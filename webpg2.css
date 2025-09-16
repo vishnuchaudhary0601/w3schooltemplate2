@@ -1,0 +1,344 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.header{
+    position: fixed;
+    height: 8%;
+    width: 100%;
+    background-color: white;
+    box-shadow: 1px 1px 15px black;
+    z-index: 1;
+}
+
+.header span{
+    position: relative;
+    top: 18px;
+    left: 60px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    letter-spacing: 3px;
+}
+
+.header span:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+.About{
+    position: relative;
+    margin-left: 880px;
+    padding-bottom: 5px;
+}
+.About a{
+    padding: 10px 20px;
+    position: relative;
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: 3px;
+}
+
+.About a:hover{
+    background-color: lightgray;
+}
+
+.fakeheader{
+    height: 6%;
+    width: 100%;
+}
+
+.page1{
+    background-image: url("https://www.w3schools.com/w3images/hamburger.jpg");
+    height: 100%;
+    width: 100%;
+}
+
+.page1 h2{
+    position: relative;
+    top: 88%;
+    margin-left: 40px;
+    font-size: 50px;
+    color: darkslategray;
+    letter-spacing: 5px;
+}
+
+.page2{
+   height: 100%;
+   width: 100%;
+}
+
+.page2 img{
+    position: relative;
+    top: 90px;
+    left: 200px;
+    width: 30%;
+    height: 80%;
+}
+
+.page2 img:hover{
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.page2 h1{
+    position: relative;
+    top: -60%;
+    margin-left: 795px;
+    letter-spacing: 5px;
+    font-weight: 400;
+}
+
+.page2 h4{
+    position: relative;
+    top: -53%;
+    margin-left: 810px;
+    letter-spacing: 5px;
+    font-weight: 400;
+}
+
+.page2 p{
+    position: relative;
+    top: -47%;
+    margin-left: 750px;
+}
+
+.page2 .peragraph{
+    position: relative;
+    top: -47%;
+    margin-left: 750px;
+    color: lightslategrey;
+}
+
+.page2 .seasonal{
+    background-color: whitesmoke;
+    padding: 2px;
+}
+
+.page3{
+    width: 100%;
+    height: 100%;
+}
+
+.page3 img{
+    position: relative;
+    top: 20%;
+    left: 60%;
+    height: 90%;
+    width: 30%;
+}
+
+.page3 img:hover{
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.page3 h1{
+    position: relative;
+    top: -70%;
+    margin-left: 400px;
+    letter-spacing: 5px;
+    font-weight: 400;
+}
+
+.page3 h4{
+    position: relative;
+    top: -63%;
+    margin-left: 250px;
+    letter-spacing: 5px;
+    font-weight: 100;
+    font-size: 20px;
+}
+
+.page3 p{
+    position: relative;
+    top: -61%;
+    margin-left: 250px;
+    font-size: 14px;
+    color: darkgrey;
+}
+
+.page3 h3{
+    position: relative;
+    top: -55%;
+    margin-left: 250px;
+    letter-spacing: 5px;
+    font-weight: 100;
+}
+
+.page3 span{
+    position: relative;
+    top: -53%;
+    color: darkgrey;
+    margin-left: 250px;
+    font-size: 14px;
+}
+
+.page3 h2{
+    position: relative;
+    top: -46%;
+    margin-left: 250px;
+    font-weight: 100;
+    font-size: 19px;
+    letter-spacing: 5px;
+}
+
+.page3 a{
+    text-decoration: none;
+    color: darkgrey;
+    position: relative;
+    top: -44%;
+    margin-left: 250px;
+    font-size: 14px;
+}
+
+.page3 .head{
+    position: relative;
+    top: -37%;
+}
+
+.page3  .head2{
+    position: relative;
+    top: -35%;
+    font-size: 14px;
+}
+
+.page3 .head3{
+    position: relative;
+    top: -27%;
+}
+
+.page3 .head4{
+    position: relative;
+    top: -25%;
+    color: darkgrey;
+    font-size: 14px;
+}
+
+.page4{
+    position: relative;
+    top: 30%;
+    height: 100%;
+    width: 70%;
+    background-color: white;
+    left: 18%;
+}
+
+.page4 h1{
+    letter-spacing: 5px;
+    font-weight: 200;
+    
+}
+
+.page4 p{
+    position: relative;
+    top: 40px;
+    font-size: 14px;
+}
+
+.page4 h3{
+    position: relative;
+    top: 9%;
+    font-size: 15px;
+    color: darkslategray;
+}
+
+.page4 .pera{
+    position: relative;
+    top: 12%;
+}
+
+.page4 .input{
+    position: relative;
+    top: 16%;
+    padding: 16px !important;
+    width: 95%;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-color: #ccc;
+}
+
+.page4 .input2{
+    position: relative;
+    top: 19%;
+    padding: 16px !important;
+    width: 95%;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-color: #ccc;
+}
+
+.page4 .input3{
+    position: relative;
+    top: 22%;
+    padding: 16px !important;
+    width: 95%;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-color: #ccc;
+    
+}
+
+.page4 .input4{
+    position: relative;
+    top: 25%;
+    padding: 16px !important;
+    width: 95%;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-color: #ccc;
+}
+
+.page4 button{
+    background-color: black;
+    color: white;
+    position: relative;
+    top: 33%;
+    margin-left: 14px;
+    padding: 8px;
+    background-color: #ccc;
+    border: none;
+    color: black;
+}
+
+.page4 button:hover{
+    background-color: antiquewhite;
+    cursor: pointer;
+}
+
+.page5{
+    position: relative;
+    top: 30%;
+    width: 100%;
+    height: 20%;
+    background-color: whitesmoke;
+}
+
+.page5 p{
+position: relative;
+top: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+padding-left: 10px;
+color: darkslategrey;
+}
+
+.page5 a{
+    padding-left: 8px;
+    color: darkslategray;
+}
